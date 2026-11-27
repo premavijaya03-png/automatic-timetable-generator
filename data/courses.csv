@@ -1,0 +1,167 @@
+Shift,Department,Semester,Class,Course,Faculty,Hours
+Shift 1,Computer Science,I,UG 1st Year,Language,,6
+Shift 1,Computer Science,I,UG 1st Year,English,,6
+Shift 1,Computer Science,I,UG 1st Year,Python,,5
+Shift 1,Computer Science,I,UG 1st Year,Python Lab,,3
+Shift 1,Computer Science,I,UG 1st Year,Digital Logic Fundamentals,,4
+Shift 1,Computer Science,I,UG 1st Year,C Lab,,2
+Shift 1,Computer Science,I,UG 1st Year,Advanced EXCEL Lab,,2
+Shift 1,Computer Science,I,UG 1st Year,Value Education,,2
+Shift 1,Computer Science,II,UG 1st Year,Tamil,,6
+Shift 1,Computer Science,II,UG 1st Year,English,,6
+Shift 1,Computer Science,II,UG 1st Year,Data Structure,NL,5
+Shift 1,Computer Science,II,UG 1st Year,Data Structure Lab,NL,3
+Shift 1,Computer Science,II,UG 1st Year,C Lab,NS,2
+Shift 1,Computer Science,II,UG 1st Year,Discrete Mathematics,NL,4
+Shift 1,Computer Science,II,UG 1st Year,Web Design Lab,X,2
+Shift 1,Computer Science,II,UG 1st Year,Web Design,X,2
+Shift 1,Computer Science,III,UG 2nd Year,Language,,6
+Shift 1,Computer Science,III,UG 2nd Year,English,,6
+Shift 1,Computer Science,III,UG 2nd Year,Microprocessor,,5
+Shift 1,Computer Science,III,UG 2nd Year,Microprocessor Lab,,3
+Shift 1,Computer Science,III,UG 2nd Year,Statistical Methods,,4
+Shift 1,Computer Science,III,UG 2nd Year,PHP Lab,,2
+Shift 1,Computer Science,III,UG 2nd Year,Cyber Security,,1
+Shift 1,Computer Science,III,UG 2nd Year,TN Skills,-,2
+Shift 1,Computer Science,III,UG 2nd Year,Environmental Studies,,1
+Shift 1,Computer Science,IV,UG 2nd Year,Tamil,,6
+Shift 1,Computer Science,IV,UG 2nd Year,English,,6
+Shift 1,Computer Science,IV,UG 2nd Year,Java,PP,4
+Shift 1,Computer Science,IV,UG 2nd Year,Java Lab,PP,3
+Shift 1,Computer Science,IV,UG 2nd Year,PHP Lab,GS,2
+Shift 1,Computer Science,IV,UG 2nd Year,Resource Management Techniques,GSU,4
+Shift 1,Computer Science,IV,UG 2nd Year,Biometrics,SS,2
+Shift 1,Computer Science,IV,UG 2nd Year,EVS,SS,1
+Shift 1,Computer Science,IV,UG 2nd Year,WB Lab,NS,2
+Shift 1,Computer Science,V,UG 3rd Year,Software Engineering,,5
+Shift 1,Computer Science,V,UG 3rd Year,DBMS,,5
+Shift 1,Computer Science,V,UG 3rd Year,DBMS Lab,,6
+Shift 1,Computer Science,V,UG 3rd Year,Project,,4
+Shift 1,Computer Science,V,UG 3rd Year,Data Mining,,4
+Shift 1,Computer Science,V,UG 3rd Year,Operating System,,4
+Shift 1,Computer Science,V,UG 3rd Year,Value Education,,2
+Shift 1,Computer Science,V,UG 3rd Year,Internship,-,0
+Shift 1,Computer Science,VI,UG 3rd Year,Computer Networks 1,PP,2
+Shift 1,Computer Science,VI,UG 3rd Year,Computer Networks 2,X,4
+Shift 1,Computer Science,VI,UG 3rd Year,.NET 1,GSU,3
+Shift 1,Computer Science,VI,UG 3rd Year,.NET 2,X,3
+Shift 1,Computer Science,VI,UG 3rd Year,.NET Lab,GSU,6
+Shift 1,Computer Science,VI,UG 3rd Year,Computer Graphics,NS,5
+Shift 1,Computer Science,VI,UG 3rd Year,Artificial Intelligence 1,ASB,2
+Shift 1,Computer Science,VI,UG 3rd Year,Artificial Intelligence 2,NS,1
+Shift 1,Computer Science,VI,UG 3rd Year,Artificial Intelligence 3,NL,2
+Shift 1,Computer Science,VI,UG 3rd Year,Image Processing using MATLAB,GS,2
+Shift 1,Computer Science,I,PG 1st Year,Analysis & Design,,6
+Shift 1,Computer Science,I,PG 1st Year,OOAD,,6
+Shift 1,Computer Science,I,PG 1st Year,Algorithms and OOPS Lab,,6
+Shift 1,Computer Science,I,PG 1st Year,Python Lab,,6
+Shift 1,Computer Science,I,PG 1st Year,Python,,6
+Shift 1,Computer Science,II,PG 1st Year,Data Mining 1,ASB,3
+Shift 1,Computer Science,II,PG 1st Year,Data Mining 2,NL,3
+Shift 1,Computer Science,II,PG 1st Year,Advanced Java,ASB,3
+Shift 1,Computer Science,II,PG 1st Year,Advanced Java 2,PP,3
+Shift 1,Computer Science,II,PG 1st Year,Advanced Java Lab,ASB,6
+Shift 1,Computer Science,II,PG 1st Year,AI & Machine Learning,NS,5
+Shift 1,Computer Science,II,PG 1st Year,Advanced Operating System,GSU,2
+Shift 1,Computer Science,II,PG 1st Year,Advanced Operating System,X,3
+Shift 1,Computer Science,II,PG 1st Year,VB.NET Lab,PP,2
+Shift 1,Computer Science,III,PG 2nd Year,Cloud Computing,,6
+Shift 1,Computer Science,III,PG 2nd Year,DIP,,6
+Shift 1,Computer Science,III,PG 2nd Year,DIP using MATLAB Lab,,6
+Shift 1,Computer Science,III,PG 2nd Year,Statistical Computing,,5
+Shift 1,Computer Science,III,PG 2nd Year,Network Security,,5
+Shift 1,Computer Science,III,PG 2nd Year,AI Tools Lab,,2
+Shift 1,Computer Science,III,PG 2nd Year,Internship,-,0
+Shift 1,Computer Science,IV,PG 2nd Year,Big Data Analytics,SS,6
+Shift 1,Computer Science,IV,PG 2nd Year,Internet of Things,GS,6
+Shift 1,Computer Science,IV,PG 2nd Year,Project 1,GS,2
+Shift 1,Computer Science,IV,PG 2nd Year,Project 2,ASB,2
+Shift 1,Computer Science,IV,PG 2nd Year,Project 3,PP,2
+Shift 1,Computer Science,IV,PG 2nd Year,Project 4,SS,2
+Shift 1,Computer Science,IV,PG 2nd Year,Project 5,NS,1
+Shift 1,Computer Science,IV,PG 2nd Year,Project 6,GSU,1
+Shift 1,Computer Science,IV,PG 2nd Year,Data Analytics & Latex Lab,SS,5
+Shift 1,Computer Science,IV,PG 2nd Year,UGC,X,3
+Shift 2 A,Computer Science,I,UG 1st Year,Tamil,,6
+Shift 2 A,Computer Science,I,UG 1st Year,English,,6
+Shift 2 A,Computer Science,I,UG 1st Year,Python,,5
+Shift 2 A,Computer Science,I,UG 1st Year,Python Lab,,3
+Shift 2 A,Computer Science,I,UG 1st Year,Digital Logic Fundamentals,,4
+Shift 2 A,Computer Science,I,UG 1st Year,C Lab,,2
+Shift 2 A,Computer Science,I,UG 1st Year,Advanced EXCEL Lab,,2
+Shift 2 A,Computer Science,I,UG 1st Year,Value Education,,2
+Shift 2 A,Computer Science,II,UG 1st Year,Tamil,,6
+Shift 2 A,Computer Science,II,UG 1st Year,English,,6
+Shift 2 A,Computer Science,II,UG 1st Year,Data Structure,PM,5
+Shift 2 A,Computer Science,II,UG 1st Year,Data Structure Lab,PM,3
+Shift 2 A,Computer Science,II,UG 1st Year,C Lab,KS,2
+Shift 2 A,Computer Science,II,UG 1st Year,Discrete Mathematics,KS,4
+Shift 2 A,Computer Science,II,UG 1st Year,Web Design Lab,KS,2
+Shift 2 A,Computer Science,II,UG 1st Year,Web Design,KS,2
+Shift 2 A,Computer Science,III,UG 2nd Year,Tamil,,6
+Shift 2 A,Computer Science,III,UG 2nd Year,English,,6
+Shift 2 A,Computer Science,III,UG 2nd Year,Microprocessor,,5
+Shift 2 A,Computer Science,III,UG 2nd Year,Microprocessor Lab,,3
+Shift 2 A,Computer Science,III,UG 2nd Year,Statistical Methods,,4
+Shift 2 A,Computer Science,III,UG 2nd Year,PHP Lab,,2
+Shift 2 A,Computer Science,III,UG 2nd Year,Cyber Security,,1
+Shift 2 A,Computer Science,III,UG 2nd Year,TN Skills,-,2
+Shift 2 A,Computer Science,III,UG 2nd Year,Environmental Studies,,1
+Shift 2 A,Computer Science,IV,UG 2nd Year,Tamil,,6
+Shift 2 A,Computer Science,IV,UG 2nd Year,English,,6
+Shift 2 A,Computer Science,IV,UG 2nd Year,Java,PV,4
+Shift 2 A,Computer Science,IV,UG 2nd Year,Java Lab,PV,3
+Shift 2 A,Computer Science,IV,UG 2nd Year,PHP Lab,PV,2
+Shift 2 A,Computer Science,IV,UG 2nd Year,Resource Management Techniques,PM,4
+Shift 2 A,Computer Science,IV,UG 2nd Year,Biometrics,KS,2
+Shift 2 A,Computer Science,IV,UG 2nd Year,EVS,KS,1
+Shift 2 A,Computer Science,IV,UG 2nd Year,Web Design Lab,PV,2
+Shift 2 A,Computer Science,V,UG 3rd Year,Software Engineering,,5
+Shift 2 A,Computer Science,V,UG 3rd Year,DBMS,,5
+Shift 2 A,Computer Science,V,UG 3rd Year,DBMS Lab,,6
+Shift 2 A,Computer Science,V,UG 3rd Year,Project,,4
+Shift 2 A,Computer Science,V,UG 3rd Year,Data Mining,,4
+Shift 2 A,Computer Science,V,UG 3rd Year,Operating System,,4
+Shift 2 A,Computer Science,V,UG 3rd Year,Value Education,,2
+Shift 2 A,Computer Science,V,UG 3rd Year,Internship,-,0
+Shift 2 A,Computer Science,VI,UG 3rd Year,Computer Networks,HS,6
+Shift 2 A,Computer Science,VI,UG 3rd Year,.NET,HS,6
+Shift 2 A,Computer Science,VI,UG 3rd Year,.NET Lab,HS,6
+Shift 2 A,Computer Science,VI,UG 3rd Year,Computer Graphics,PV,5
+Shift 2 A,Computer Science,VI,UG 3rd Year,Artificial Intelligence,PM,5
+Shift 2 A,Computer Science,VI,UG 3rd Year,Image Processing using MATLAB,KS,2
+Shift 2 A,Computer Science,VI,UG 3rd Year,Extension Activity,-,0
+Shift 2 B,Computer Science,I,UG 1st Year,Language,,6
+Shift 2 B,Computer Science,I,UG 1st Year,English,,6
+Shift 2 B,Computer Science,I,UG 1st Year,Python,,5
+Shift 2 B,Computer Science,I,UG 1st Year,Python Lab,,3
+Shift 2 B,Computer Science,I,UG 1st Year,Digital Logic Fundamentals,,4
+Shift 2 B,Computer Science,I,UG 1st Year,C Lab,,2
+Shift 2 B,Computer Science,I,UG 1st Year,Advanced EXCEL Lab,,2
+Shift 2 B,Computer Science,I,UG 1st Year,Value Education,,2
+Shift 2 B,Computer Science,II,UG 1st Year,Tamil,,6
+Shift 2 B,Computer Science,II,UG 1st Year,English,,6
+Shift 2 B,Computer Science,II,UG 1st Year,Data Structure,JN,5
+Shift 2 B,Computer Science,II,UG 1st Year,Data Structure Lab,JN,3
+Shift 2 B,Computer Science,II,UG 1st Year,C Lab,Y,2
+Shift 2 B,Computer Science,II,UG 1st Year,Discrete Mathematics,Y,4
+Shift 2 B,Computer Science,II,UG 1st Year,Web Design Lab,Y,2
+Shift 2 B,Computer Science,II,UG 1st Year,Web Design,Y,2
+Shift 2 B,Computer Science,III,UG 2nd Year,Tamil,,6
+Shift 2 B,Computer Science,III,UG 2nd Year,English,,6
+Shift 2 B,Computer Science,III,UG 2nd Year,Microprocessor,,5
+Shift 2 B,Computer Science,III,UG 2nd Year,Microprocessor Lab,,3
+Shift 2 B,Computer Science,III,UG 2nd Year,Statistical Methods,,4
+Shift 2 B,Computer Science,III,UG 2nd Year,PHP Lab,,2
+Shift 2 B,Computer Science,III,UG 2nd Year,Cyber Security,,1
+Shift 2 B,Computer Science,III,UG 2nd Year,TN Skills,-,2
+Shift 2 B,Computer Science,III,UG 2nd Year,Environmental Studies,,1
+Shift 2 B,Computer Science,IV,UG 2nd Year,Language,,6
+Shift 2 B,Computer Science,IV,UG 2nd Year,English,,6
+Shift 2 B,Computer Science,IV,UG 2nd Year,Java,JN,4
+Shift 2 B,Computer Science,IV,UG 2nd Year,Java Lab,JN,3
+Shift 2 B,Computer Science,IV,UG 2nd Year,PHP Lab,JN,2
+Shift 2 B,Computer Science,IV,UG 2nd Year,Resource Management Techniques,Y,4
+Shift 2 B,Computer Science,IV,UG 2nd Year,Biometrics,Y,2
+Shift 2 B,Computer Science,IV,UG 2nd Year,EVS,JN,1
+Shift 2 B,Computer Science,IV,UG 2nd Year,Web Desgin Lab,Y,2
